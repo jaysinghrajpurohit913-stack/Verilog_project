@@ -14,3 +14,4 @@
 Waveform: open `uart.vcd` in GTKWave.
 
 Status: verified in simulation only; not yet tested on FPGA hardware.
+"# Verilog_project" 
